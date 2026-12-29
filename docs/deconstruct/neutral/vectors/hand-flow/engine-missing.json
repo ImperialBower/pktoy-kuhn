@@ -1,9 +1,0 @@
-{
-  "epic": "DECON-05",
-  "behavior": "engine-missing",
-  "data": {
-    "status_starts": "Failed to load WASM",
-    "deal_shown": true,
-    "learning_buttons_enabled": [false, false]
-  }
-}
